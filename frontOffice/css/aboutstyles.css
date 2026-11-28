@@ -5,12 +5,13 @@ body {
   background-size: cover;
 }
 header {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    background-image: url(../../images/backgrounds/bold-bg.png);
-    background-repeat: no-repeat;
-    background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url(../../images/backgrounds/bold-bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 #logo {
   height: 56px;
@@ -64,4 +65,19 @@ footer a {
   text-decoration: none;
   font-weight: bold;
   margin: 15px;
+}
+.nav-links {
+  text-decoration: none;
+  color: #4a2a05;
+  padding: 10px 20px;
+  border: 2px solid #c27c0e;
+  border-radius: 50px;
+  background-image: url(../../images/backgrounds/nav-button-background.png);
+  background-size: cover;
+  transition: 120ms;
+  display: inline-block;
+  margin: 5px 5px 10px 5px;
+}
+.nav-links:hover {
+  transform: scale(1.1);
 }

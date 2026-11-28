@@ -1,0 +1,118 @@
+body {
+  background-image: url(../../images/backgrounds/body-bg.jpg);
+  background-repeat: no-repeat;
+  margin: 0;
+  background-size: cover;
+}
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url(../../images/backgrounds/bold-bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#logo {
+  height: 56px;
+  width: auto;
+  position: relative;
+}
+figcaption{
+    color: antiquewhite;
+    font-weight: bold;
+    padding-bottom: 20%;
+}
+.nav-links {
+  text-decoration: none;
+  color: #4a2a05;
+  padding: 10px 20px;
+  border: 2px solid #c27c0e;
+  border-radius: 50px;
+  background-image: url(../../images/backgrounds/nav-button-background.png);
+  background-size: cover;
+  transition: 120ms;
+  display: inline-block;
+  margin: 5px 5px 10px 5px;
+}
+.nav-links:hover {
+  transform: scale(1.1);
+}
+main {
+  padding: 100px;
+}
+.prodect {
+  text-align: center;
+  width: 500px;
+  min-height: 400px;
+  border-radius: 20px;
+  background-image: url(../../images/backgrounds/card-background.png);
+  background-size: cover;
+}
+
+/* the form: a column container that holds the fieldset */
+.prodect form {
+  flex: 1;                /* grow to fill the parent's free space (only works if .prodect has display: flex) */
+  display: flex;          /* makes the form a flex container so its children can be laid out and stretched */
+  flex-direction: column; /* stacks the children vertically */
+  min-height: 0;          /* lets the form shrink instead of overflowing its parent */
+}
+
+/* the fieldset: holds the legend, text, and all the fields */
+.prodect fieldset {
+  flex: 1;                /* grow to fill the form */
+  display: flex;          /* flex container so the fields can be stacked with spacing */
+  flex-direction: column; /* label/input groups stack from top to bottom */
+  gap: 10px;              /* space between each stacked item */
+  border: none;           /* removes the default grey fieldset border */
+  margin: 0;              /* removes the browser's default fieldset margin */
+  padding: 20px;          /* inner spacing between the card edge and the content */
+  box-sizing: border-box; /* padding counts inside the width/height instead of adding to it */
+  min-height: 0;          /* lets the fieldset shrink instead of overflowing */
+}
+
+/* the row that puts name and mail side by side */
+.prodect .row {
+  display: flex;          /* places its children (the two .field divs) next to each other horizontally */
+  gap: 12px;              /* space between the name and mail fields */
+}
+
+/* each label + input pair inside the row */
+.prodect .field {
+  flex: 1;                /* both fields take equal width, so each gets half the row */
+  min-width: 0;           /* allows them to shrink below their content size so they don't overflow */
+}
+
+/* the inputs inside those pairs */
+.prodect .field input {
+  width: 100%;            /* input fills its half of the row */
+  box-sizing: border-box; /* border and padding stay inside that 100% width */
+}
+
+/* the message box */
+.prodect textarea {
+  field-sizing: content;  /* makes the textarea grow taller automatically as you type */
+  min-height: 80px;       /* starting size of the textarea */
+  max-height: 250px;      /* stops growing at this height, then scrolls instead */
+  min-width: 400px;
+  box-sizing: border-box; /* padding and border stay inside that 100% */
+  overflow-wrap: anywhere; /* breaks long unbroken text like "aaaa..." onto new lines */
+  resize: none;           /* hides the manual drag-to-resize handle */
+}
+
+#prodects {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 120px;
+  margin: 10px;
+}
+legend{
+    width: 100%;              /* spans the whole card so alignment and the underline work */
+    padding: 0;               /* removes the default legend padding */
+    margin-bottom: 10px;      /* space between the title and the paragraph below */
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #4a2a05;           /* same dark brown as your nav links */
+    text-align: left;         /* or center, to match the rest of the card */
+}
