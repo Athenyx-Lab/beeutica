@@ -116,3 +116,14 @@ legend{
     color: #4a2a05;           /* same dark brown as your nav links */
     text-align: left;         /* or center, to match the rest of the card */
 }
+.bob{
+  background-image: url(../../images/backgrounds/header-bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  border-color: #c27c0e;
+  display: block;
+  text-align: center;
+  width: 300px;
+  margin: auto;
+}

@@ -1,0 +1,16 @@
+ok here is my try + ideas on the database of my project :
+the database gonna have two tables one for the user and the second for the admin
+
+for the user it is just much simpler:
+-name
+-email
+-title
+-message
+-id_user (i think it's better to be incremented )
+
+for the admin i think:
+-id_admin
+-name
+-role
+-login
+-password

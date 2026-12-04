@@ -21,7 +21,7 @@
     <main>
         <div id="prodects">
             <section class="prodect">
-                <form method="">
+                <form method="post" action="/frontOffice/php/contactus.php">
                     <fieldset>
                         <legend>send us a message</legend>
                         <p>fill out this from and we will try and contact you as so as possible</p>
@@ -32,40 +32,37 @@
                             </div>
                             <div class="field">
                                 <label for="mail">mail:</label>
-                                <input type="text" id="mail">
+                                <input type="text" id="mail" name="mail">
                             </div>
                         </div>
                         <label for="subject">subject:</label>
-                        <input type="text" id="subject">
+                        <input type="text" id="subject" name="title">
                         <label for="message">message:</label>
-                        <textarea name="" id="message"></textarea>
+                        <textarea name="msg" id="message" ></textarea>
                     </fieldset>
                     <div id="fbutton">
-                        <input type="submit" value="send" class="nav-links">
-                        <input type="reset" value="reset" class="nav-links">
+                        <input type="submit" value="send" class="nav-links" >
+                        <input type="reset" value="reset" class="nav-links" >
                     </div>
                 </form>
             </section>
             <section class="prodect">
-                <div>
-                    <img src="" alt="">
-                    <h2></h2>
-                    <p></p>
+                <div class="bob">
+                    <h2>where are we ?</h2>
+                    <p>56MP+J83, Raf Raf</p>
                 </div>
-                <div>
-                    <img src="" alt="">
-                    <h2></h2>
-                    <p></p>
+                <div class="bob">
+                    <h2>wanna call us ?</h2>
+                    <p>4558789</p>
                 </div>
-                <div>
-                    <img src="" alt="">
-                    <h2></h2>
-                    <p></p>
+                <div class="bob">
+                    <h2>wanna email us?</h2>
+                    <p>beeutica@gmail.com</p>
                 </div>
-                <div>
-                    <img src="" alt="">
-                    <h2></h2>
-                    <p></p>
+                <div class="bob">
+                    <h2>work hours</h2>
+                    <p>monday-friday :10h-16h</p>
+                    <p>saturdy:9h-12h</p>
                 </div>
             </section>
         </div>
