@@ -127,3 +127,21 @@ legend{
   width: 300px;
   margin: auto;
 }
+.error {
+  display: block;
+  min-height: 1.1em;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: #8b1e0b;
+  text-align: left;
+  width: 100%;
+}
+#op {
+  margin: 0;
+  cursor: pointer;
+}
+.msg-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="../css/contactus.css">
+    <script src="../js/contactscontrols.js" defer></script>
 </head>
 <body>
     <header>
@@ -21,24 +22,31 @@
     <main>
         <div id="prodects">
             <section class="prodect">
-                <form method="post" action="/frontOffice/php/contactus.php">
+                <form method="post" action="../php/contactus.php" id="form">
                     <fieldset>
                         <legend>send us a message</legend>
                         <p>fill out this from and we will try and contact you as so as possible</p>
                         <div class="row">
                             <div class="field">
-                                <label for="name">name:</label>
-                                <input type="text" id="name">
+                                <label for="name" >name:</label>
+                                <input type="text" id="name" name="name">
+                                <small class="error" id="name_error"></small>
                             </div>
                             <div class="field">
                                 <label for="mail">mail:</label>
                                 <input type="text" id="mail" name="mail">
+                                <small class="error" id="mail_error"></small>
                             </div>
                         </div>
                         <label for="subject">subject:</label>
                         <input type="text" id="subject" name="title">
-                        <label for="message">message:</label>
-                        <textarea name="msg" id="message" ></textarea>
+                        <small class="error" id="sub_error"></small>
+                        <div class="msg-toggle">
+                            <label for="message">message:</label>
+                            <input type="checkbox" name="op" id="op">
+                        </div>
+                        <textarea name="msg" id="message" disabled></textarea>
+                        <small class="error" id="msg_error"></small>
                     </fieldset>
                     <div id="fbutton">
                         <input type="submit" value="send" class="nav-links" >
