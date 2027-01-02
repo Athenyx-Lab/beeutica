@@ -16,7 +16,7 @@ A static website for a Tunisian honey brand, with English and Arabic text but it
 ## Progress log
 - [x] Homepage with navbar, hero section and social buttons
 - [x] Product cards section
-- [ ] About us page 
-- [ ] Contact section
+- [X] About us page 
+- [X] Contact section
 - [ ] Mobile responsive layout
 - [ ] Host on GitHub Pages
